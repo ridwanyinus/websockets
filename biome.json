@@ -1,0 +1,12 @@
+{
+	"formatter": {
+		"lineWidth": 120
+	},
+	"javascript": {
+		"formatter": {
+			"lineWidth": 120,
+			"quoteStyle": "single",
+			"indentWidth": 4
+		}
+	}
+}
